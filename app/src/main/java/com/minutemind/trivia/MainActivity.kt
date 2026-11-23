@@ -166,10 +166,15 @@ class MainActivity : Activity() {
     }
 
     private fun showRewardedHint() {
-        if (adOnScreen) return
+        if (adOnScreen) {
+            emit("unavailable()")
+            emit("adClosed()")
+            return
+        }
         val ad = rewardedAd
         if (ad == null || !consentInformation.canRequestAds()) {
             emit("unavailable()")
+            emit("adClosed()")
             if (ad == null) loadRewarded()
             return
         }
@@ -179,24 +184,23 @@ class MainActivity : Activity() {
         ad.fullScreenContentCallback = object : FullScreenContentCallback() {
             override fun onAdDismissedFullScreenContent() {
                 adOnScreen = false
-                if (!rewardEarned) emit("unavailable()")
+                // Only award when the SDK confirmed the full rewarded event.
+                if (rewardEarned) emit("earnedHint()") else emit("unavailable()")
+                emit("adClosed()")
                 loadRewarded()
                 sendStatus()
             }
             override fun onAdFailedToShowFullScreenContent(error: AdError) {
                 adOnScreen = false
-                if (!rewardEarned) emit("unavailable()")
+                emit("unavailable()")
+                emit("adClosed()")
                 loadRewarded()
                 sendStatus()
             }
         }
         sendStatus()
         ad.show(this, OnUserEarnedRewardListener {
-            if (!rewardEarned) {
-                rewardEarned = true
-                // A hint credit is only granted from the SDK's earned-reward callback.
-                emit("earnedHint()")
-            }
+            rewardEarned = true
         })
     }
 

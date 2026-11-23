@@ -11,8 +11,8 @@ android {
         applicationId = "com.minutemind.trivia"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.3.0-testads"
+        versionCode = 4
+        versionName = "0.3.1-testads"
     }
 
     buildFeatures { buildConfig = true }
