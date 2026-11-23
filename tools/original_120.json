@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "world-001",
+    "category": "World",
+    "question": "Which country is home to the city of Kyoto?",
+    "correct": "Japan",
+    "incorrect": [
+      "China",
+      "South Korea",
+      "Thailand"
+    ],
+    "explanation": "Kyoto was Japan's imperial capital for over a thousand years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "world-002",
+    "category": "World",
+    "question": "What is the capital of Canada?",
+    "correct": "Ottawa",
+    "incorrect": [
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "explanation": "Ottawa became Canada's capital in 1857.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "world-003",
+    "category": "World",
+    "question": "Which river flows through Paris?",
+    "correct": "Seine",
+    "incorrect": [
+      "Thames",
+      "Rhine",
+      "Danube"
+    ],
+    "explanation": "The Seine winds through central Paris.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "world-004",
+    "category": "World",
+    "question": "Which continent contains the Sahara Desert?",
+    "correct": "Africa",
+    "incorrect": [
+      "Asia",
+      "Australia",
+      "South America"
+    ],
+    "explanation": "The Sahara spans much of North Africa.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "world-005",
+    "category": "World",
+    "question": "What is the largest ocean on Earth?",
+    "correct": "Pacific Ocean",
+    "incorrect": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "explanation": "The Pacific covers more area than any other ocean.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "world-006",
+    "category": "World",
+    "question": "Which country uses the yen as its currency?",
+    "correct": "Japan",
+    "incorrect": [
+      "Vietnam",
+      "South Korea",
+      "Thailand"
+    ],
+    "explanation": "The Japanese yen is abbreviated JPY.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "world-007",
+    "category": "World",
+    "question": "Which mountain range separates much of Europe from Asia?",
+    "correct": "Ural Mountains",
+    "incorrect": [
+      "Andes",
+      "Rockies",
+      "Alps"
+    ],
+    "explanation": "The Ural Mountains form a conventional boundary between Europe and Asia.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "world-008",
+    "category": "World",
+    "question": "On which continent is Peru located?",
+    "correct": "South America",
+    "incorrect": [
+      "Central America",
+      "Africa",
+      "Europe"
+    ],
+    "explanation": "Peru lies on the western coast of South America.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "world-009",
+    "category": "World",
+    "question": "Which country is famous for the ancient city of Petra?",
+    "correct": "Jordan",
+    "incorrect": [
+      "Egypt",
+      "Greece",
+      "Morocco"
+    ],
+    "explanation": "Petra is an archaeological site in southern Jordan.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "world-010",
+    "category": "World",
+    "question": "Which sea lies between northeastern Africa and the Arabian Peninsula?",
+    "correct": "Red Sea",
+    "incorrect": [
+      "Black Sea",
+      "Caspian Sea",
+      "North Sea"
+    ],
+    "explanation": "The Red Sea connects to the Indian Ocean through the Bab el-Mandeb strait.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "world-011",
+    "category": "World",
+    "question": "Which capital city stands on the River Thames?",
+    "correct": "London",
+    "incorrect": [
+      "Dublin",
+      "Rome",
+      "Madrid"
+    ],
+    "explanation": "The Thames runs through the heart of London.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "world-012",
+    "category": "World",
+    "question": "Which country has the city of Auckland?",
+    "correct": "New Zealand",
+    "incorrect": [
+      "Australia",
+      "Canada",
+      "Ireland"
+    ],
+    "explanation": "Auckland is the largest city in New Zealand by population.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "world-013",
+    "category": "World",
+    "question": "Which island country lies south of India?",
+    "correct": "Sri Lanka",
+    "incorrect": [
+      "Iceland",
+      "Madagascar",
+      "Cyprus"
+    ],
+    "explanation": "Sri Lanka sits in the Indian Ocean southeast of India's tip.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "world-014",
+    "category": "World",
+    "question": "Which desert covers much of northern Chile?",
+    "correct": "Atacama",
+    "incorrect": [
+      "Gobi",
+      "Kalahari",
+      "Mojave"
+    ],
+    "explanation": "The Atacama is one of Earth's driest non-polar deserts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "world-015",
+    "category": "World",
+    "question": "Which European country has Lisbon as its capital?",
+    "correct": "Portugal",
+    "incorrect": [
+      "Spain",
+      "Italy",
+      "Belgium"
+    ],
+    "explanation": "Lisbon is Portugal's capital and largest city.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "science-001",
+    "category": "Science",
+    "question": "What gas do plants absorb during photosynthesis?",
+    "correct": "Carbon dioxide",
+    "incorrect": [
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "explanation": "Plants use carbon dioxide, water, and light to produce sugars.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "science-002",
+    "category": "Science",
+    "question": "What is the chemical symbol for gold?",
+    "correct": "Au",
+    "incorrect": [
+      "Ag",
+      "Go",
+      "Gd"
+    ],
+    "explanation": "Au comes from the Latin word aurum.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "science-003",
+    "category": "Science",
+    "question": "Which planet is known for its prominent rings?",
+    "correct": "Saturn",
+    "incorrect": [
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "explanation": "Saturn's rings are made mainly of ice particles and rock fragments.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "science-004",
+    "category": "Science",
+    "question": "What is the basic unit of electrical current?",
+    "correct": "Ampere",
+    "incorrect": [
+      "Volt",
+      "Watt",
+      "Ohm"
+    ],
+    "explanation": "The ampere measures the rate at which electric charge flows.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "science-005",
+    "category": "Science",
+    "question": "How many bones are usually in an adult human body?",
+    "correct": "206",
+    "incorrect": [
+      "180",
+      "242",
+      "300"
+    ],
+    "explanation": "Most adults have 206 bones, although the number can vary slightly.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "science-006",
+    "category": "Science",
+    "question": "What instrument measures atmospheric pressure?",
+    "correct": "Barometer",
+    "incorrect": [
+      "Thermometer",
+      "Hygrometer",
+      "Anemometer"
+    ],
+    "explanation": "A barometer records air pressure.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "science-007",
+    "category": "Science",
+    "question": "What is the nearest star to Earth?",
+    "correct": "The Sun",
+    "incorrect": [
+      "Sirius",
+      "Proxima Centauri",
+      "Polaris"
+    ],
+    "explanation": "The Sun is the star at the center of our solar system.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "science-008",
+    "category": "Science",
+    "question": "What do we call water changing from liquid to gas?",
+    "correct": "Evaporation",
+    "incorrect": [
+      "Condensation",
+      "Freezing",
+      "Deposition"
+    ],
+    "explanation": "Evaporation occurs when surface water molecules escape into the air.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "science-009",
+    "category": "Science",
+    "question": "What does DNA stand for?",
+    "correct": "Deoxyribonucleic acid",
+    "incorrect": [
+      "Digital nucleotide array",
+      "Double nitrogen acid",
+      "Dynamic nucleic atom"
+    ],
+    "explanation": "DNA carries genetic information in living things.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "science-010",
+    "category": "Science",
+    "question": "Which force keeps planets in orbit around the Sun?",
+    "correct": "Gravity",
+    "incorrect": [
+      "Magnetism",
+      "Friction",
+      "Buoyancy"
+    ],
+    "explanation": "Gravity provides the attraction that bends planetary motion into orbits.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "science-011",
+    "category": "Science",
+    "question": "Which organ pumps blood around the human body?",
+    "correct": "Heart",
+    "incorrect": [
+      "Liver",
+      "Lung",
+      "Kidney"
+    ],
+    "explanation": "The heart circulates blood through blood vessels.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "science-012",
+    "category": "Science",
+    "question": "Which type of wave is sound?",
+    "correct": "Mechanical wave",
+    "incorrect": [
+      "Electromagnetic wave",
+      "Gamma ray",
+      "Radio wave"
+    ],
+    "explanation": "Sound requires a medium such as air, water, or a solid.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "science-013",
+    "category": "Science",
+    "question": "What pH value is neutral at about 25 °C?",
+    "correct": "7",
+    "incorrect": [
+      "1",
+      "10",
+      "14"
+    ],
+    "explanation": "Pure water is neutral at roughly pH 7 at 25 °C.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "science-014",
+    "category": "Science",
+    "question": "Which element has atomic number 1?",
+    "correct": "Hydrogen",
+    "incorrect": [
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "explanation": "Hydrogen contains one proton in its nucleus.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "science-015",
+    "category": "Science",
+    "question": "Which part of an atom carries a negative electric charge?",
+    "correct": "Electron",
+    "incorrect": [
+      "Proton",
+      "Neutron",
+      "Nucleus"
+    ],
+    "explanation": "Electrons have negative charge.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "history-001",
+    "category": "History",
+    "question": "In which year did the first human land on the Moon?",
+    "correct": "1969",
+    "incorrect": [
+      "1959",
+      "1975",
+      "1983"
+    ],
+    "explanation": "Apollo 11 landed on the Moon in July 1969.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "history-002",
+    "category": "History",
+    "question": "Which ancient civilization built Machu Picchu?",
+    "correct": "Inca",
+    "incorrect": [
+      "Roman",
+      "Maya",
+      "Viking"
+    ],
+    "explanation": "Machu Picchu was built by the Inca in present-day Peru.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "history-003",
+    "category": "History",
+    "question": "What wall divided a European city from 1961 to 1989?",
+    "correct": "Berlin Wall",
+    "incorrect": [
+      "Hadrian's Wall",
+      "Great Wall of China",
+      "Western Wall"
+    ],
+    "explanation": "The Berlin Wall divided East and West Berlin.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "history-004",
+    "category": "History",
+    "question": "Which ship sank on its maiden voyage in 1912?",
+    "correct": "Titanic",
+    "incorrect": [
+      "Lusitania",
+      "Bismarck",
+      "Britannic"
+    ],
+    "explanation": "RMS Titanic sank in the North Atlantic in April 1912.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "history-005",
+    "category": "History",
+    "question": "Who was the first president of the United States?",
+    "correct": "George Washington",
+    "incorrect": [
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "John Adams"
+    ],
+    "explanation": "Washington served as president from 1789 to 1797.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "history-006",
+    "category": "History",
+    "question": "Which empire built the Colosseum?",
+    "correct": "Roman Empire",
+    "incorrect": [
+      "Ottoman Empire",
+      "British Empire",
+      "Persian Empire"
+    ],
+    "explanation": "The Colosseum was built in ancient Rome during the Flavian dynasty.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "history-007",
+    "category": "History",
+    "question": "Which invention is commonly associated with Johannes Gutenberg?",
+    "correct": "Movable-type printing press in Europe",
+    "incorrect": [
+      "Steam engine",
+      "Telephone",
+      "Airplane"
+    ],
+    "explanation": "Gutenberg's movable-type printing methods transformed European book production.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "history-008",
+    "category": "History",
+    "question": "In which century did World War I begin?",
+    "correct": "20th century",
+    "incorrect": [
+      "18th century",
+      "19th century",
+      "21st century"
+    ],
+    "explanation": "World War I began in 1914.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "history-009",
+    "category": "History",
+    "question": "Which country gave the Statue of Liberty to the United States?",
+    "correct": "France",
+    "incorrect": [
+      "Italy",
+      "Canada",
+      "Germany"
+    ],
+    "explanation": "France presented the Statue of Liberty as a gift of friendship.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "history-010",
+    "category": "History",
+    "question": "What was the name of the first artificial Earth satellite?",
+    "correct": "Sputnik 1",
+    "incorrect": [
+      "Apollo 11",
+      "Voyager 1",
+      "Mir"
+    ],
+    "explanation": "The Soviet Union launched Sputnik 1 in 1957.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "history-011",
+    "category": "History",
+    "question": "Which civilization used hieroglyphic writing extensively?",
+    "correct": "Ancient Egyptians",
+    "incorrect": [
+      "Ancient Greeks",
+      "Ancient Romans",
+      "Ancient Persians"
+    ],
+    "explanation": "Hieroglyphs were one of the writing systems of ancient Egypt.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "history-012",
+    "category": "History",
+    "question": "Which explorer's expedition completed the first circumnavigation of Earth?",
+    "correct": "Ferdinand Magellan's expedition",
+    "incorrect": [
+      "Christopher Columbus's first voyage",
+      "James Cook's first voyage",
+      "Marco Polo's journey"
+    ],
+    "explanation": "Magellan died during the voyage; Juan Sebastián Elcano completed it.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "history-013",
+    "category": "History",
+    "question": "What year did the Berlin Wall fall?",
+    "correct": "1989",
+    "incorrect": [
+      "1979",
+      "1999",
+      "1969"
+    ],
+    "explanation": "The Berlin Wall opened on 9 November 1989.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "history-014",
+    "category": "History",
+    "question": "Which English document was sealed by King John in 1215?",
+    "correct": "Magna Carta",
+    "incorrect": [
+      "Bill of Rights 1689",
+      "Domesday Book",
+      "Act of Union"
+    ],
+    "explanation": "Magna Carta was first issued in 1215.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "history-015",
+    "category": "History",
+    "question": "Which era followed the European Middle Ages in many historical periodizations?",
+    "correct": "Renaissance",
+    "incorrect": [
+      "Bronze Age",
+      "Stone Age",
+      "Iron Age"
+    ],
+    "explanation": "The Renaissance began in parts of Europe during the late medieval period.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "technology-001",
+    "category": "Technology",
+    "question": "What does URL stand for?",
+    "correct": "Uniform Resource Locator",
+    "incorrect": [
+      "Universal Reading Link",
+      "User Routing Language",
+      "Unified Resource Library"
+    ],
+    "explanation": "A URL identifies the location of a resource on the web.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "technology-002",
+    "category": "Technology",
+    "question": "What does CPU stand for?",
+    "correct": "Central Processing Unit",
+    "incorrect": [
+      "Central Program Utility",
+      "Computer Personal Unit",
+      "Core Process Upload"
+    ],
+    "explanation": "The CPU executes instructions in a computer.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "technology-003",
+    "category": "Technology",
+    "question": "Which company developed the Android operating system initially?",
+    "correct": "Android Inc.",
+    "incorrect": [
+      "Microsoft",
+      "Nokia",
+      "IBM"
+    ],
+    "explanation": "Android Inc. developed Android before Google acquired the company.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "technology-004",
+    "category": "Technology",
+    "question": "What does HTTPS add to regular HTTP?",
+    "correct": "Encrypted communication",
+    "incorrect": [
+      "Faster Wi-Fi speed",
+      "Unlimited storage",
+      "Offline browsing"
+    ],
+    "explanation": "HTTPS uses TLS to protect data in transit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "technology-005",
+    "category": "Technology",
+    "question": "What is two-factor authentication designed to improve?",
+    "correct": "Account security",
+    "incorrect": [
+      "Screen brightness",
+      "Battery capacity",
+      "Download speed"
+    ],
+    "explanation": "It requires two distinct factors to verify identity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "technology-006",
+    "category": "Technology",
+    "question": "Which file extension commonly indicates a PDF document?",
+    "correct": ".pdf",
+    "incorrect": [
+      ".exe",
+      ".mp3",
+      ".png"
+    ],
+    "explanation": "PDF stands for Portable Document Format.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "technology-007",
+    "category": "Technology",
+    "question": "Which unit is commonly used to measure network speed?",
+    "correct": "Megabits per second",
+    "incorrect": [
+      "Degrees Celsius",
+      "Kilograms",
+      "Lumens"
+    ],
+    "explanation": "Mbps means millions of bits per second.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "technology-008",
+    "category": "Technology",
+    "question": "What is a strong password practice?",
+    "correct": "Use a long unique password for each account",
+    "incorrect": [
+      "Reuse a short password",
+      "Share passwords by email",
+      "Use your birth date for every site"
+    ],
+    "explanation": "Unique passwords limit the damage from a single leaked credential.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "technology-009",
+    "category": "Technology",
+    "question": "What does RAM mainly provide?",
+    "correct": "Temporary working memory",
+    "incorrect": [
+      "Permanent printed output",
+      "Internet access",
+      "Electrical power"
+    ],
+    "explanation": "RAM stores data in use while a device is operating.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "technology-010",
+    "category": "Technology",
+    "question": "What kind of device connects a home network to an internet service?",
+    "correct": "Router",
+    "incorrect": [
+      "Printer",
+      "Monitor",
+      "Scanner"
+    ],
+    "explanation": "A router directs traffic between networks.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "technology-011",
+    "category": "Technology",
+    "question": "Which format is typically used to store compressed audio?",
+    "correct": "MP3",
+    "incorrect": [
+      "PNG",
+      "CSV",
+      "SVG"
+    ],
+    "explanation": "MP3 is a common audio-compression format.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "technology-012",
+    "category": "Technology",
+    "question": "What is the purpose of a software update?",
+    "correct": "Fix bugs and improve software",
+    "incorrect": [
+      "Increase screen weight",
+      "Replace all hardware",
+      "Delete every user file"
+    ],
+    "explanation": "Updates can fix vulnerabilities and add improvements.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "technology-013",
+    "category": "Technology",
+    "question": "What does GPS stand for?",
+    "correct": "Global Positioning System",
+    "incorrect": [
+      "General Packet Signal",
+      "Global Printing Service",
+      "Geographic Processing Script"
+    ],
+    "explanation": "GPS is a satellite-based positioning system.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "technology-014",
+    "category": "Technology",
+    "question": "Which storage technology has no moving mechanical parts?",
+    "correct": "Solid-state drive",
+    "incorrect": [
+      "Hard disk drive",
+      "Magnetic tape",
+      "Optical disc drive"
+    ],
+    "explanation": "An SSD stores data in electronic flash memory.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "technology-015",
+    "category": "Technology",
+    "question": "Which browser feature reduces automatic cross-site cookie access?",
+    "correct": "Tracking protection",
+    "incorrect": [
+      "Zoom level",
+      "Print preview",
+      "Bookmark folders"
+    ],
+    "explanation": "Tracking protections can limit cross-site tracking.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nature-001",
+    "category": "Nature",
+    "question": "What is the world's largest living land animal?",
+    "correct": "African bush elephant",
+    "incorrect": [
+      "Hippopotamus",
+      "Giraffe",
+      "White rhinoceros"
+    ],
+    "explanation": "African bush elephants are the heaviest living land animals.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "nature-002",
+    "category": "Nature",
+    "question": "Which animal undergoes metamorphosis from caterpillar to adult?",
+    "correct": "Butterfly",
+    "incorrect": [
+      "Dolphin",
+      "Eagle",
+      "Shark"
+    ],
+    "explanation": "Butterflies pass through egg, larva, pupa, and adult stages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "nature-003",
+    "category": "Nature",
+    "question": "What do bees collect from flowers to make honey?",
+    "correct": "Nectar",
+    "incorrect": [
+      "Sand",
+      "Leaves",
+      "Bark"
+    ],
+    "explanation": "Bees transform flower nectar into honey.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nature-004",
+    "category": "Nature",
+    "question": "Which layer of Earth contains the plates that move?",
+    "correct": "Lithosphere",
+    "incorrect": [
+      "Inner core",
+      "Outer core",
+      "Mesosphere"
+    ],
+    "explanation": "Earth's tectonic plates are pieces of the lithosphere.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "nature-005",
+    "category": "Nature",
+    "question": "Which mammal can fly using powered wings?",
+    "correct": "Bat",
+    "incorrect": [
+      "Flying squirrel",
+      "Sugar glider",
+      "Colugo"
+    ],
+    "explanation": "Bats are the only mammals capable of sustained powered flight.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "nature-006",
+    "category": "Nature",
+    "question": "What is the scientific name for the study of birds?",
+    "correct": "Ornithology",
+    "incorrect": [
+      "Entomology",
+      "Geology",
+      "Botany"
+    ],
+    "explanation": "Ornithologists study birds.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nature-007",
+    "category": "Nature",
+    "question": "Which is the largest species of penguin?",
+    "correct": "Emperor penguin",
+    "incorrect": [
+      "Little penguin",
+      "Gentoo penguin",
+      "Adélie penguin"
+    ],
+    "explanation": "Emperor penguins are the tallest and heaviest penguins.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "nature-008",
+    "category": "Nature",
+    "question": "What does a deciduous tree typically do in autumn in temperate regions?",
+    "correct": "Sheds its leaves",
+    "incorrect": [
+      "Grows coral",
+      "Stops using water permanently",
+      "Turns into a conifer"
+    ],
+    "explanation": "Many deciduous trees shed leaves before winter.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "nature-009",
+    "category": "Nature",
+    "question": "Which animal is known for building dams?",
+    "correct": "Beaver",
+    "incorrect": [
+      "Otter",
+      "Seal",
+      "Badger"
+    ],
+    "explanation": "Beavers build dams that can create ponds and wetlands.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nature-010",
+    "category": "Nature",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "correct": "Nitrogen",
+    "incorrect": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "explanation": "Nitrogen makes up about 78 percent of dry air.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "nature-011",
+    "category": "Nature",
+    "question": "Which is an example of a marsupial?",
+    "correct": "Kangaroo",
+    "incorrect": [
+      "Fox",
+      "Horse",
+      "Tiger"
+    ],
+    "explanation": "Marsupials typically carry developing young in a pouch.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "nature-012",
+    "category": "Nature",
+    "question": "What is a group of lions called?",
+    "correct": "Pride",
+    "incorrect": [
+      "Herd",
+      "School",
+      "Colony"
+    ],
+    "explanation": "A pride usually consists of related females, their young, and males.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "nature-013",
+    "category": "Nature",
+    "question": "Where do coral reefs generally thrive?",
+    "correct": "Warm shallow sunlit seas",
+    "incorrect": [
+      "Deep freshwater lakes",
+      "Frozen rivers",
+      "Dry deserts"
+    ],
+    "explanation": "Reef-building corals commonly depend on symbiotic algae and sunlight.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "nature-014",
+    "category": "Nature",
+    "question": "Which animal is the tallest living land animal?",
+    "correct": "Giraffe",
+    "incorrect": [
+      "Camel",
+      "Moose",
+      "Elephant"
+    ],
+    "explanation": "Giraffes can grow taller than any other living land animal.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "nature-015",
+    "category": "Nature",
+    "question": "What is the process by which rock breaks down at Earth's surface?",
+    "correct": "Weathering",
+    "incorrect": [
+      "Photosynthesis",
+      "Pollination",
+      "Transpiration"
+    ],
+    "explanation": "Weathering breaks rock into smaller pieces or alters its minerals.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sports-001",
+    "category": "Sports",
+    "question": "How many players are on the field for one soccer team at the start of a standard match?",
+    "correct": "11",
+    "incorrect": [
+      "9",
+      "10",
+      "12"
+    ],
+    "explanation": "A standard association football team begins with 11 players.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sports-002",
+    "category": "Sports",
+    "question": "In tennis, what is the score called when both players have 40?",
+    "correct": "Deuce",
+    "incorrect": [
+      "Love",
+      "Advantage",
+      "Match point"
+    ],
+    "explanation": "Deuce means the score is tied at 40-all.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sports-003",
+    "category": "Sports",
+    "question": "Which sport uses a shuttlecock?",
+    "correct": "Badminton",
+    "incorrect": [
+      "Squash",
+      "Table tennis",
+      "Volleyball"
+    ],
+    "explanation": "Badminton players hit a feathered or synthetic shuttlecock.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sports-004",
+    "category": "Sports",
+    "question": "How many points is a touchdown worth in American football, before any conversion?",
+    "correct": "6",
+    "incorrect": [
+      "3",
+      "5",
+      "7"
+    ],
+    "explanation": "A touchdown scores six points before the extra-point or two-point attempt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sports-005",
+    "category": "Sports",
+    "question": "What is the maximum break in standard snooker without a free ball?",
+    "correct": "147",
+    "incorrect": [
+      "100",
+      "155",
+      "180"
+    ],
+    "explanation": "Fifteen reds, fifteen blacks, and the colors give a maximum break of 147.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sports-006",
+    "category": "Sports",
+    "question": "Which country hosted the first modern Olympic Games in 1896?",
+    "correct": "Greece",
+    "incorrect": [
+      "France",
+      "United Kingdom",
+      "United States"
+    ],
+    "explanation": "Athens hosted the first modern Olympic Games.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sports-007",
+    "category": "Sports",
+    "question": "In cricket, how many legal balls are in a standard over?",
+    "correct": "6",
+    "incorrect": [
+      "5",
+      "7",
+      "8"
+    ],
+    "explanation": "An over normally consists of six legal deliveries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sports-008",
+    "category": "Sports",
+    "question": "What color jersey is awarded to the overall leader of the Tour de France?",
+    "correct": "Yellow",
+    "incorrect": [
+      "Green",
+      "White",
+      "Red"
+    ],
+    "explanation": "The yellow jersey identifies the general-classification leader.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sports-009",
+    "category": "Sports",
+    "question": "In basketball, how many points is a successful free throw worth?",
+    "correct": "1",
+    "incorrect": [
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "Each successful free throw adds one point.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sports-010",
+    "category": "Sports",
+    "question": "What does 'par' describe in golf?",
+    "correct": "Expected strokes for a hole or course",
+    "incorrect": [
+      "Number of clubs allowed",
+      "Maximum time per shot",
+      "Golf ball diameter"
+    ],
+    "explanation": "Par is the standard number of strokes assigned to a hole or course.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sports-011",
+    "category": "Sports",
+    "question": "What sport is played at Wimbledon?",
+    "correct": "Tennis",
+    "incorrect": [
+      "Golf",
+      "Cricket",
+      "Rugby"
+    ],
+    "explanation": "Wimbledon is one of tennis's four Grand Slam tournaments.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sports-012",
+    "category": "Sports",
+    "question": "In baseball, how many strikes usually make a strikeout?",
+    "correct": "3",
+    "incorrect": [
+      "2",
+      "4",
+      "5"
+    ],
+    "explanation": "A batter usually strikes out after three strikes.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sports-013",
+    "category": "Sports",
+    "question": "What is the distance of an official marathon?",
+    "correct": "42.195 kilometres",
+    "incorrect": [
+      "40 kilometres",
+      "50 kilometres",
+      "26 kilometres"
+    ],
+    "explanation": "The standard marathon distance is 42.195 km, or 26 miles 385 yards.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sports-014",
+    "category": "Sports",
+    "question": "Which sport has a pommel horse event?",
+    "correct": "Artistic gymnastics",
+    "incorrect": [
+      "Fencing",
+      "Diving",
+      "Weightlifting"
+    ],
+    "explanation": "The pommel horse is a men's artistic gymnastics apparatus.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sports-015",
+    "category": "Sports",
+    "question": "Which event combines swimming, cycling, and running?",
+    "correct": "Triathlon",
+    "incorrect": [
+      "Decathlon",
+      "Biathlon",
+      "Pentathlon"
+    ],
+    "explanation": "A triathlon is contested in swim-bike-run order.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "film_and_tv-001",
+    "category": "Film & TV",
+    "question": "Which film features a character named Simba?",
+    "correct": "The Lion King",
+    "incorrect": [
+      "Finding Nemo",
+      "Frozen",
+      "Shrek"
+    ],
+    "explanation": "Simba is the lion prince in Disney's The Lion King.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "film_and_tv-002",
+    "category": "Film & TV",
+    "question": "Which fantasy film series features the character Frodo Baggins?",
+    "correct": "The Lord of the Rings",
+    "incorrect": [
+      "Harry Potter",
+      "Star Wars",
+      "Jurassic Park"
+    ],
+    "explanation": "Frodo is a central hobbit character in Tolkien's story and its film adaptations.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "film_and_tv-003",
+    "category": "Film & TV",
+    "question": "What is the name of the cowboy toy in Toy Story?",
+    "correct": "Woody",
+    "incorrect": [
+      "Buzz",
+      "Rex",
+      "Slinky"
+    ],
+    "explanation": "Woody is a pull-string cowboy doll.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "film_and_tv-004",
+    "category": "Film & TV",
+    "question": "Which movie franchise features a spaceship called the Millennium Falcon?",
+    "correct": "Star Wars",
+    "incorrect": [
+      "Star Trek",
+      "Avatar",
+      "Transformers"
+    ],
+    "explanation": "Han Solo's ship is the Millennium Falcon in Star Wars.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "film_and_tv-005",
+    "category": "Film & TV",
+    "question": "Which film follows a clownfish searching for his son?",
+    "correct": "Finding Nemo",
+    "incorrect": [
+      "Shark Tale",
+      "Happy Feet",
+      "Moana"
+    ],
+    "explanation": "Marlin searches for Nemo across the ocean.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "film_and_tv-006",
+    "category": "Film & TV",
+    "question": "What kind of creature is Shrek?",
+    "correct": "Ogre",
+    "incorrect": [
+      "Troll",
+      "Dragon",
+      "Goblin"
+    ],
+    "explanation": "Shrek is a green ogre.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "film_and_tv-007",
+    "category": "Film & TV",
+    "question": "Which film features Elsa and Anna?",
+    "correct": "Frozen",
+    "incorrect": [
+      "Tangled",
+      "Brave",
+      "Encanto"
+    ],
+    "explanation": "Elsa and Anna are sisters in Disney's Frozen.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "film_and_tv-008",
+    "category": "Film & TV",
+    "question": "Which superhero uses a shield with a star?",
+    "correct": "Captain America",
+    "incorrect": [
+      "Spider-Man",
+      "Thor",
+      "Iron Man"
+    ],
+    "explanation": "Captain America is known for his star-marked shield.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "film_and_tv-009",
+    "category": "Film & TV",
+    "question": "Which 1993 film features a theme park with cloned dinosaurs?",
+    "correct": "Jurassic Park",
+    "incorrect": [
+      "King Kong",
+      "Jaws",
+      "Back to the Future"
+    ],
+    "explanation": "Jurassic Park is based on Michael Crichton's novel.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "film_and_tv-010",
+    "category": "Film & TV",
+    "question": "Which fictional school does Harry Potter attend?",
+    "correct": "Hogwarts",
+    "incorrect": [
+      "Nevermore",
+      "Xavier Institute",
+      "Sunnydale High"
+    ],
+    "explanation": "Hogwarts School of Witchcraft and Wizardry is in the Harry Potter series.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "film_and_tv-011",
+    "category": "Film & TV",
+    "question": "What is the name of the snowman in Frozen?",
+    "correct": "Olaf",
+    "incorrect": [
+      "Sven",
+      "Kristoff",
+      "Hans"
+    ],
+    "explanation": "Olaf is the friendly animated snowman.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "film_and_tv-012",
+    "category": "Film & TV",
+    "question": "Which television series features a time-traveling character called the Doctor?",
+    "correct": "Doctor Who",
+    "incorrect": [
+      "Sherlock",
+      "The Crown",
+      "Lost"
+    ],
+    "explanation": "Doctor Who is a long-running British science-fiction series.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "film_and_tv-013",
+    "category": "Film & TV",
+    "question": "Which animated film includes the character Lightning McQueen?",
+    "correct": "Cars",
+    "incorrect": [
+      "Planes",
+      "Up",
+      "Ratatouille"
+    ],
+    "explanation": "Lightning McQueen is a racing car in Pixar's Cars.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "film_and_tv-014",
+    "category": "Film & TV",
+    "question": "Which superhero is also known as Bruce Wayne?",
+    "correct": "Batman",
+    "incorrect": [
+      "Superman",
+      "Aquaman",
+      "Flash"
+    ],
+    "explanation": "Bruce Wayne is Batman's secret identity.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "film_and_tv-015",
+    "category": "Film & TV",
+    "question": "Which musical film features the songs 'Do-Re-Mi' and 'My Favorite Things'?",
+    "correct": "The Sound of Music",
+    "incorrect": [
+      "Grease",
+      "La La Land",
+      "Mamma Mia!"
+    ],
+    "explanation": "Both songs are performed in The Sound of Music.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "everyday-001",
+    "category": "Everyday",
+    "question": "What should you do first if a message asks for your bank password?",
+    "correct": "Do not share it and contact the bank independently",
+    "incorrect": [
+      "Reply with your password",
+      "Click every link",
+      "Forward it to strangers"
+    ],
+    "explanation": "Legitimate banks do not need your password in a message.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "everyday-002",
+    "category": "Everyday",
+    "question": "When comparing products, what does a unit price help you assess?",
+    "correct": "Cost per standard quantity",
+    "incorrect": [
+      "Return policy duration",
+      "Product weight alone",
+      "Brand popularity"
+    ],
+    "explanation": "Unit prices make different pack sizes easier to compare.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "everyday-003",
+    "category": "Everyday",
+    "question": "Which household device detects smoke?",
+    "correct": "Smoke alarm",
+    "incorrect": [
+      "Thermostat",
+      "Router",
+      "Water meter"
+    ],
+    "explanation": "Smoke alarms provide early warning of a possible fire.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "everyday-004",
+    "category": "Everyday",
+    "question": "Why should you read a food label for allergens?",
+    "correct": "To identify ingredients that could trigger a reaction",
+    "incorrect": [
+      "To find the store opening hours",
+      "To estimate delivery time",
+      "To learn the retailer's password"
+    ],
+    "explanation": "Allergen information helps people avoid ingredients they need to avoid.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "everyday-005",
+    "category": "Everyday",
+    "question": "What does a 'best before' date usually relate to?",
+    "correct": "Food quality",
+    "incorrect": [
+      "Guaranteed food poisoning after that date",
+      "Expiry of household insurance",
+      "Store closing time"
+    ],
+    "explanation": "A best-before date generally concerns quality rather than being an absolute safety cutoff.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "everyday-006",
+    "category": "Everyday",
+    "question": "What is a sensible first step when you receive an unexpected login code?",
+    "correct": "Do not share the code with anyone",
+    "incorrect": [
+      "Post it publicly",
+      "Send it to a stranger",
+      "Disable every update"
+    ],
+    "explanation": "One-time login codes can be used to access your account.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "everyday-007",
+    "category": "Everyday",
+    "question": "Which kitchen tool is used to measure ingredient temperature?",
+    "correct": "Food thermometer",
+    "incorrect": [
+      "Measuring cup",
+      "Colander",
+      "Whisk"
+    ],
+    "explanation": "A food thermometer measures internal food temperature.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "everyday-008",
+    "category": "Everyday",
+    "question": "Which type of payment typically means borrowing money to repay later?",
+    "correct": "Credit card purchase",
+    "incorrect": [
+      "Debit card purchase",
+      "Cash payment",
+      "Gift card redemption"
+    ],
+    "explanation": "A credit card typically provides revolving credit subject to terms.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "everyday-009",
+    "category": "Everyday",
+    "question": "What helps protect your files if a computer fails?",
+    "correct": "A separate backup",
+    "incorrect": [
+      "A brighter screen",
+      "More desktop icons",
+      "Louder speakers"
+    ],
+    "explanation": "Backups let you recover data when a device fails.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "everyday-010",
+    "category": "Everyday",
+    "question": "What does the lock icon in a browser address bar usually indicate?",
+    "correct": "An encrypted HTTPS connection",
+    "incorrect": [
+      "The website is guaranteed honest",
+      "The product is always genuine",
+      "No personal data can ever be collected"
+    ],
+    "explanation": "HTTPS encryption does not guarantee a site's trustworthiness.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "everyday-011",
+    "category": "Everyday",
+    "question": "When driving in heavy rain, which action generally improves safety?",
+    "correct": "Reduce speed and increase following distance",
+    "incorrect": [
+      "Drive faster to finish early",
+      "Brake sharply at random",
+      "Switch off all lights"
+    ],
+    "explanation": "More distance allows extra time to react on wet roads.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "everyday-012",
+    "category": "Everyday",
+    "question": "What is an emergency fund mainly intended for?",
+    "correct": "Unexpected necessary expenses",
+    "incorrect": [
+      "Routine advertising emails",
+      "Entertainment subscriptions only",
+      "Buying collectibles"
+    ],
+    "explanation": "An emergency fund helps absorb unexpected financial shocks.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "everyday-013",
+    "category": "Everyday",
+    "question": "If a QR code is pasted over an original code, what is a sensible precaution?",
+    "correct": "Check the destination before entering information",
+    "incorrect": [
+      "Assume it is always safe",
+      "Enter your password immediately",
+      "Turn off every security feature"
+    ],
+    "explanation": "Tampered QR codes can lead to fraudulent websites.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "everyday-014",
+    "category": "Everyday",
+    "question": "When cooking rice, why should leftovers be cooled promptly and refrigerated?",
+    "correct": "To reduce bacterial growth",
+    "incorrect": [
+      "To increase salt content",
+      "To remove all starch",
+      "To eliminate all allergies"
+    ],
+    "explanation": "Prompt cooling and refrigeration help reduce foodborne illness risk.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "everyday-015",
+    "category": "Everyday",
+    "question": "What is a useful step before installing a mobile app?",
+    "correct": "Review its permissions and publisher",
+    "incorrect": [
+      "Grant every permission automatically",
+      "Disable all device security",
+      "Share your banking password"
+    ],
+    "explanation": "App permissions should match what an app needs to do.",
+    "difficulty": "hard"
+  }
+]
