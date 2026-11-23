@@ -1,1 +1,49 @@
 
+name: Build MinuteMind Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  android-debug-apk:
+    name: Build debug APK in the cloud
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Check out game source
+        uses: actions/checkout@v4
+
+      - name: Java 17 for Android Gradle Plugin
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Android SDK command-line tools
+        uses: android-actions/setup-android@v4
+
+      - name: Android SDK 36
+        run: sdkmanager --install 'platforms;android-36' 'build-tools;36.0.0'
+
+      - name: Set up Gradle 8.13
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Compile Android app
+        run: gradle --no-daemon --stacktrace :app:assembleDebug
+
+      - name: Publish APK for download
+        uses: actions/upload-artifact@v4
+        with:
+          name: MinuteMind-Android-Debug-APK
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
+
